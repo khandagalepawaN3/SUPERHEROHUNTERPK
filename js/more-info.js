@@ -5,6 +5,7 @@ let title = document.getElementById('page-title');
 // getting the heroInfo object which was stored when the user clicked on more info
 let heroInfo = JSON.parse(localStorage.getItem("heroInfo"));
 
+
 // Changing the title of the page according to the characters name
 title.innerHTML = heroInfo.name + " | SH";
 
