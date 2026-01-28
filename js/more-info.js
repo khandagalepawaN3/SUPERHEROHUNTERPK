@@ -8,6 +8,8 @@ let heroInfo = JSON.parse(localStorage.getItem("heroInfo"));
 // Changing the title of the page according to the characters name
 title.innerHTML = heroInfo.name + " | SH";
 
+
+
 window.addEventListener("load", function () {
      // getting the favouritesCharacterIDs for displaying the appropriate button accoring to the existance of character in favourites
      let favouritesCharacterIDs = localStorage.getItem("favouritesCharacterIDs");
